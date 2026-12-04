@@ -14,7 +14,7 @@ AI 解读使用当前选中两人的资料、场景和观察方向，可在发�
 
 已在 Windows 便携 EXE 和安卓模拟器安装的 APK 验证六人配对、固定成员、移除成员及快照重开。AI 请求通过本地模拟回复检查。
 
-- [Windows 10/11 x64 便携版](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-windows-x64.exe)，SHA-256 为 `4288EF406FAFB1145F9B9BE07E55BA1170FFD0BFEECEEB10A5AE9C03FBBE3788`。
-- [Android 8.0+ 覆盖安装包](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-android.apk)，SHA-256 为 `DB40E36600150D7456F40EC02A9BBA00A8260A41CB8EC4FADFC905B50C9DA805`。
+- [Windows 10/11 x64 便携版](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-windows-x64.exe)，SHA-256 为 `4288EF406FAFB1145F9B9BE07E55BA1170FFD0BFEECEEB10A5AE9C03FBBE3788`。
+- [Android 8.0+ 覆盖安装包](https://github.com/tanmi1573/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-android.apk)，SHA-256 为 `DB40E36600150D7456F40EC02A9BBA00A8260A41CB8EC4FADFC905B50C9DA805`。
 
 软件附带的起卦说明图片来自南怀瑾《易经杂说》（维护者提供出处，版本及页码待补充）。相关权利归相应权利人所有，出处标注不等同于公开再分发授权。
