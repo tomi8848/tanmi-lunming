@@ -8,18 +8,20 @@
 
 ## 下载与安装
 
-当前安卓版为 **v1.12.13**，电脑版为 **v1.12.10**。点击下表直接下载，或进入 [版本发布列表](https://github.com/tomi8848/tanmi-lunming/releases) 查看各版本说明和 SHA-256 校验文件。
+当前安卓版和电脑版均为 **v1.12.16**。点击下表直接下载，或进入 [版本发布列表](https://github.com/tomi8848/tanmi-lunming/releases) 查看各版本说明和 SHA-256 校验文件。
 
 | 平台 | 下载文件 | 系统要求 | 使用方式 |
 | --- | --- | --- | --- |
-| Windows | [下载电脑版 EXE v1.12.10](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.10/tanmi-lunming-1.12.10-windows-x64.exe) | Windows 10 / 11，x64 | 下载后双击运行，无需另外安装 Python 或 Node.js |
-| Android | [下载安卓版 APK v1.12.13](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.13/tanmi-lunming-1.12.13-android.apk) | Android 8.0 及以上 | 允许对应下载来源安装应用，再打开 APK 安装；已有旧版请覆盖安装 |
+| Windows | [下载电脑版 EXE v1.12.16](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-windows-x64.exe) | Windows 10 / 11，x64 | 下载后双击运行，无需另外安装 Python 或 Node.js |
+| Android | [下载安卓版 APK v1.12.16](https://github.com/tomi8848/tanmi-lunming/releases/download/v1.12.16/tanmi-lunming-1.12.16-android.apk) | Android 8.0 及以上 | 允许对应下载来源安装应用，再打开 APK 安装；已有旧版请覆盖安装 |
 
 GitHub 下载附件使用英文文件名，软件内名称仍为“坛醚论命”。
 
 Windows 为便携版，首次启动需要解压运行资源，请稍等。当前 EXE 未做商业代码签名，Windows 可能提示未知发布者；请核对下载来源和文件校验值，不需要关闭系统防护。
 
 安卓请保持系统 WebView 更新。已有旧版时，使用同一发布者签名的 APK **覆盖安装**，不要先卸载，以保留本机记录。
+
+v1.12.16 在两端支持 **2–6 人八字合参**及**双人紫微合参**。进入「子平八字 → 合盘 → 添加成员」查看全组四柱，再选择任意两人对照。六人共 15 对，固定一人后显示与其相关的 5 对。[查看双端更新说明](RELEASE-v1.12.16.md)。
 
 安卓版 v1.12.13 改进紫微竖屏小盘。十二宫分别显示对齐的流年、小限虚岁，盘面跟随系统切换深色模式。[查看安卓版更新说明](RELEASE-v1.12.13-android.md)。
 
